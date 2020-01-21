@@ -2,7 +2,7 @@ You will need a linux machine to operate the Gazebo simulator and ROS.
 - Go to the VirtualBox download page [here](https://www.virtualbox.org/wiki/Downloads)
 - Download from appropriate link for your host OS (OS X for most Cantina Employees)
 - Run the installer
-- Download Lubuntu 16.04 [here](http://cdimage.ubuntu.com/lubuntu/releases/16.04/release/)
+- Download Lubuntu 16.04 [here](http://cdimage.ubuntu.com/lubuntu/releases/16.04/release/) (you probably need the AMD64 version)
 - Open VirtualBox
 - Select New
 - Give your VM a name like `kitten-licker`
