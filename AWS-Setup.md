@@ -31,7 +31,7 @@
 }
 ```
 
-#### Creating a Session Token
+### Session Tokens
 
 1. Download and install the [Amazon Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/installing.html)
 2. Configure the command line interface. [Find more info](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html). 
