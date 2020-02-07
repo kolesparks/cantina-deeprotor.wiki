@@ -4,13 +4,15 @@
 
 _Didn't click the DeepRacer link? Here's the TL;DR._
 > Developers of all skill levels can get hands on with machine learning through a cloud based 3D racing simulator, fully autonomous 1/18th scale race car driven by reinforcement learning, and global racing league.
-### Reinforcement Learning
-1. A robot sees a cookie.
-2. The robot moves.
-3. The distance between the robot and the cookie is measured.
-4. A penalty/reward is computed using the output of step 3. 
-5. The robot's model is updated using the output of step 4. 
-6. The algorithm begins again at step 1. 
+### Example Training Process
+1. The drone's onboard camera sends an image to the model (an observation).
+2. The model is a [deep neural network](https://en.wikipedia.org/wiki/Deep_learning) which maps the image to an output action.
+3. The action is sent to the drone's control system.
+4. The distance between the drone and a target position is measured.
+5. A penalty/reward is computed using the output of step 3. 
+6. Step 1-5 are repeated _n_ times.
+7. The observations, actions, and rewards from the previous _n_ episodes are used to adjust the model.
+8. Step 1-7 are repeated until the model can adequately move the drone to the target position. 
 
 _You may read further details on [Wikipedia](https://en.wikipedia.org/wiki/Reinforcement_learning)._
 ## Application Overview
