@@ -18,10 +18,24 @@
 ### Build the Application
 * Run `deeprotor build-local` inside the ssh session.
 
-### Set Up GUI
+### Setup GUI
 > The virtual camera sensor requires a running X server. The easiest way to get that is to run the training and evaluation commands in a GUI terminal.
 
 1. Run `deepracer halt` from the host to stop the VM
 2. Open the VM's settings through the VirutalBox GUI, go to display, increase the video RAM and enable 3d acceleration.
 3. Select `VMSVGA` as the graphics driver. _Gazebo appears to be unstable with `VboxVGA`._
-4. `deepracer up` to start the VM. You should now be able to access the VM GUI from the VirtualBox GUI 
+4. `deepracer up` to start the VM. You should now be able to access the VM GUI from the VirtualBox GUI
+
+### [Setup AWS](https://github.com/Kolefn/cantina-deeprotor/wiki/AWS-Setup)
+
+### Run the Application
+
+> The simulation is configured using environment variables in `.env` and `.creds`, which should be created by `deeprotor setup` and `deeprotor refresh-creds`.
+
+Once the environment variables are set and adjusted for your use, you can run local training from a GUI terminal.
+
+```bash
+deeprotor train-local [--verbose]
+```
+
+
