@@ -33,9 +33,10 @@
 
 #### Creating a Session Token
 
-1. Download and install the Amazon Command Line Interface http://docs.aws.amazon.com/cli/latest/userguide/installing.html
-2. Configure the command line interface, and specify "text" as the output format http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html
+1. Download and install the [Amazon Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/installing.html)
+2. Configure the command line interface. [Find more info](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html). 
     - `aws configure`
+    - Specify `text` as the output format
 2. Refresh the session token and temp access key/secret, stored in `.creds`
     - `deeprotor refresh-creds`
 
