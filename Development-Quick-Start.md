@@ -38,4 +38,21 @@ Once the environment variables are set and adjusted for your use, you can run lo
 deeprotor train-local [--verbose]
 ```
 
+### Measuring Progress
+
+As the reinforcement learning model improves, the reward function will increase. You can see the graph of this reward function using [AWS Cloudwatch](https://console.aws.amazon.com/cloudwatch/home)
+
+`Metrics` (left panel) -> `All` -> `AWSRoboMakerSimulation` -> `Metrics with no dimensions` -> `Metric Name` -> `DeepRotorRewardPerEpisode`
+
+You can think of this metric as an indicator of how well your model has been trained. If the graph has plateaued, then the model is not learning any further.
+
+![deeprotor-metrics.png](https://github.com/Kolefn/cantina-deeprotor/blob/deeprotor/docs/images/deeprotor-metrics.png)
+
+### Evaluating the model
+
+> This will run the application for a few episodes without updating the model. It is useful for observing behavior at a certain checkpoint. 
+
+```bash
+deeprotor evaluate [--verbose]
+```
 
