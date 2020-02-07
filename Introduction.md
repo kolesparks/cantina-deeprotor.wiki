@@ -14,7 +14,7 @@ _Didn't click the DeepRacer link? Here's the TL;DR._
 7. The observations, actions, and rewards from the previous _n_ episodes are used to adjust the model.
 8. Step 1-7 are repeated until the model can adequately move the drone to the target position. 
 
-_You may read further details on [Wikipedia](https://en.wikipedia.org/wiki/Reinforcement_learning)._
+_You may read further details about Reinforcement Learning on [Wikipedia](https://en.wikipedia.org/wiki/Reinforcement_learning)._
 ## Application Overview
 #### The Primary Stack:
 * [Tensorflow](https://www.tensorflow.org/) 
