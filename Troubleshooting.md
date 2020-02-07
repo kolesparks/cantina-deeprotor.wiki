@@ -1,5 +1,3 @@
-### Troubleshooting
-
 #### Where do I find logs?
 Colcon build logs are located in `simulation_ws/log`. Simulation and training logs are located in `~/.ros/log/latest`.
 
