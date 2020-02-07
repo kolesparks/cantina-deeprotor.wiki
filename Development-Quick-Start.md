@@ -1,0 +1,27 @@
+### Install Two Things
+1. [Vagrant](https://www.vagrantup.com/docs/installation/)
+2. [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+
+### Then, Run These Commands From Your Host Machine
+
+1. `git clone https://github.com/kolefn/cantina-deeprotor.git`
+2. `cd cantina-deeprotor`
+3. `./scripts/deeprotor setup`
+
+### Wait 10-15 Minutes
+> The script is adding a `deeprotor` command to your host and guest profiles, booting up the guest VM, and installing dependencies needed to build and run the application.
+
+### Connect to the VM Using SSH
+>_Run `deeprotor up` first if the VM is not running._
+* Run `deeprotor ssh` to connect.
+
+### Build the Application
+* Run `deeprotor build-local` inside the ssh session.
+
+### Set Up GUI
+> The virtual camera sensor requires a running X server. The easiest way to get that is to run the training and evaluation commands in a GUI terminal.
+
+1. Run `deepracer halt` from the host to stop the VM
+2. Open the VM's settings through the VirutalBox GUI, go to display, increase the video RAM and enable 3d acceleration.
+3. Select `VMSVGA` as the graphics driver. _Gazebo appears to be unstable with `VboxVGA`._
+4. `deepracer up` to start the VM. You should now be able to access the VM GUI from the VirtualBox GUI 
