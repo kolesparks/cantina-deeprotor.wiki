@@ -9,7 +9,7 @@ _Didn't click the DeepRacer link? Here's the TL;DR._
 2. The model is a [deep neural network](https://en.wikipedia.org/wiki/Deep_learning) which maps the image to an output action.
 3. The action is sent to the drone's control system.
 4. The distance between the drone and a target position is measured.
-5. A penalty/reward is computed using the output of step 3. 
+5. A penalty/reward is computed using the output of step 4. 
 6. Step 1-5 are repeated _n_ times.
 7. The observations, actions, and rewards from the previous _n_ episodes are used to adjust the model.
 8. Step 1-7 are repeated until the model can adequately move the drone to the target position. 
