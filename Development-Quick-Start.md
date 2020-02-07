@@ -1,9 +1,9 @@
-### Install Two Things
+### Install Three Things
 1. [Vagrant](https://www.vagrantup.com/docs/installation/)
 2. [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+3. [VNC Connect](https://www.realvnc.com/en/connect/download/viewer/)
 
 ### Then, Run These Commands From Your Host Machine
-
 1. `git clone https://github.com/kolefn/cantina-deeprotor.git`
 2. `cd cantina-deeprotor`
 3. `./scripts/deeprotor setup`
@@ -19,12 +19,10 @@
 * Run `deeprotor build-local` inside the ssh session.
 
 ### Setup GUI
-> The virtual camera sensor requires a running X server. The easiest way to get that is to run the training and evaluation commands in a GUI terminal.
+> `deeprotor` also installs a desktop environment. This is required for training, evaluation, and inspecting the simulation through the Gazebo UI. 
 
-1. Run `deepracer halt` from the host to stop the VM
-2. Open the VM's settings through the VirutalBox GUI, go to display, increase the video RAM and enable 3d acceleration.
-3. Select `VMSVGA` as the graphics driver. _Gazebo appears to be unstable with `VboxVGA`._
-4. `deepracer up` to start the VM. You should now be able to access the VM GUI from the VirtualBox GUI
+1. (optional) run `deeprotor run-gui` _The desktop is started automatically when needed but can also be run manually._
+2. Access the GUI over VNC Connect at `localhost:5900`
 
 ### [Setup AWS](https://github.com/Kolefn/cantina-deeprotor/wiki/AWS-Setup)
 
