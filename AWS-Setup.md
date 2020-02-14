@@ -33,7 +33,7 @@
 
 ### Session Tokens
 
-1. Download and install the [Amazon Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/installing.html)
+1. Download and install the [Amazon Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv1.html#install-tool-pip)
 2. Configure the command line interface. [Find more info](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html). 
     - `aws configure`
     - Specify `text` as the output format
