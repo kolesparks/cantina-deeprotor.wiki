@@ -13,7 +13,7 @@
 
 ### Connect to the VM Using SSH
 >_Run `deeprotor up` first if the VM is not running._
-* Run `deeprotor ssh` to connect.
+* Run `deeprotor ssh` to connect (Open a new terminal window if you get a "command not found" error).
 
 ### Build the Application
 * Run `deeprotor build-local` inside the ssh session.
